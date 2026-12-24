@@ -28,15 +28,6 @@ PawCare is a Java desktop application for pet clinics. Staff can register pets, 
 
 ![Appointment form and visit history filtered by status](docs/screenshots/appointments.png)
 
-## Run the project
-
-Install IntelliJ IDEA, Git and JDK 17. IntelliJ IDEA's bundled Maven is sufficient.
-
-1. In IntelliJ IDEA, choose **Get from Version Control** or **Clone Repository**.
-2. Enter `https://github.com/thasf1ya/PawCare.git` and select **Clone**.
-3. Open the project as a Maven project and let IntelliJ IDEA load the dependencies from `pom.xml`.
-4. Under **File → Project Structure → Project**, set the project SDK to JDK 17.
-5. Open `src/main/java/com/pawcare/Main.java` and run `Main.main()`. Use the project root as the working directory.
 
 ## Built with
 
@@ -80,4 +71,4 @@ Git ignores the `data/` directory and all `.dat` files. A fresh clone starts wit
 
 [Read the full PawCare project documentation (PDF)](docs/PawCare_Documentation.pdf)
 
-*Made with care, for those who care.*
+
