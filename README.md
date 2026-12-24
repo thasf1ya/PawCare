@@ -1,8 +1,6 @@
 
 # PawCare
 
-*Happy paws, healthy lives.*
-
 PawCare is a Java desktop application for pet clinics. Staff can register pets, look up veterinarians and schedule visits. The dashboard shows today's workload and upcoming appointments at a glance.
 
 ![PawCare dashboard showing visit counts and upcoming appointments](docs/screenshots/dashboard.png)
