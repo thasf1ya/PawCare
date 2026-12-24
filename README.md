@@ -1,6 +1,6 @@
 ﻿<div align="center">
 
-# 🌿 PawCare 2.0
+#  PawCare 2.0
 
 A desktop workspace for pet clinics
 
