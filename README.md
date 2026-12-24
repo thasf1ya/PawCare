@@ -6,9 +6,11 @@ A desktop workspace for pet clinics
 
 ![Java 17](https://img.shields.io/badge/Java-17-355E48?style=flat-square) ![Swing](https://img.shields.io/badge/UI-Swing-789A82?style=flat-square) ![Maven](https://img.shields.io/badge/Build-Maven-E3EDE4?style=flat-square)
 
-[Project documentation (PDF)](docs/PawCare_Documentation.pdf)
-
 </div>
+
+## Project Documentation
+
+[View the PawCare 2.0 project documentation (PDF)](docs/PawCare_Documentation.pdf)
 
 ## A day at the clinic
 
